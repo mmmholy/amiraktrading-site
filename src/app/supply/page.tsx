@@ -5,11 +5,11 @@ import { Container, Hero, PageIntro, QuoteBand, SplitPanel } from "@/components/
 export const metadata: Metadata = {
   title: "Supply & Delivery to Ethiopia",
   description:
-    "Sunflower oil bought direct from refineries in Türkiye, the UAE and the Black Sea region, shipped through the Port of Djibouti and delivered in Ethiopia.",
+    "Sunflower oil bought direct from refineries in Russia, Ukraine, Türkiye and the UAE, shipped through the Port of Djibouti and delivered in Ethiopia.",
 };
 
 const ROUTE = [
-  ["01", "Refinery", "Oil is bought direct from crushing and refining plants in Türkiye, the UAE and the Black Sea region."],
+  ["01", "Refinery", "Oil is bought direct from crushing and refining plants in Russia, Ukraine, Türkiye and the UAE."],
   ["02", "Sea freight", "Packed oil is loaded into containers and shipped, insured, to the Port of Djibouti."],
   ["03", "Djibouti", "Discharge, transit documents and onward booking to Ethiopia."],
   ["04", "Ethiopia", "Customs clearance and inland trucking to the agreed delivery point."],

@@ -21,7 +21,7 @@ export function SiteHeader() {
   return (
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-colors duration-300 ${
-        scrolled || open ? "bg-navy" : "bg-navy/70 backdrop-blur-sm"
+        scrolled || open ? "bg-navy shadow-[0_1px_0_rgba(255,255,255,0.06)]" : "bg-navy"
       }`}
     >
       <div className="mx-auto flex h-[72px] max-w-[1240px] items-center justify-between px-5 md:px-10">

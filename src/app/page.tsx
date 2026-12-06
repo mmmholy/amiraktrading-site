@@ -15,7 +15,7 @@ import {
 export default function Home() {
   return (
     <>
-      <Hero img={IMG.heroField} caption="From the sunflower fields of the Black Sea to kitchens across Ethiopia" />
+      <Hero img={IMG.heroField} caption="From the sunflower fields of Russia, Ukraine and Türkiye to kitchens across Ethiopia" />
 
       <section className="pb-6 pt-16 md:pt-24">
         <Container>

@@ -7,7 +7,7 @@ export function SiteFooter() {
     <footer className="bg-navy-deep text-white/75">
       <div className="mx-auto grid max-w-[1240px] gap-10 px-5 py-16 md:grid-cols-[1.5fr_1fr_1fr] md:px-10">
         <div>
-          <Logo className="text-white" />
+          <Logo tone="deep" />
           <p className="mt-5 max-w-[34ch] text-[14.5px] leading-relaxed">
             Importer and wholesale supplier of refined sunflower oil for Ethiopia.
           </p>
